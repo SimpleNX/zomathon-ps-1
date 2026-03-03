@@ -1,0 +1,16 @@
+scenario_id,label,kpt,ert,num_riders,selected_rider,selected_ttr,notify_delay,outcome
+S01,Baseline – Perfect match exists,15,17,5,Diana,17,0.0,Immediate
+S02,All riders much faster than KPT,20,22,5,Jack,5,17.0,Delayed
+S03,All riders too slow – no valid pick,10,12,5,None,—,—,No Rider
+S04,Very short KPT (5 min),5,7,5,Rita,7,0.0,Immediate
+S05,Very long KPT (45 min),45,47,5,Xander,47,0.0,Immediate
+S06,Tie – two riders equidistant from ERT,15,17,5,Zoe,15,2.0,Delayed
+S07,Only one valid rider,12,14,5,Hana,14,0.0,Immediate
+S08,All riders at exactly ERT,10,12,5,Jade,12,0.0,Immediate
+S09,Fractional TTRs – GPS precision,18,20,5,Sue,19.5,0.5,Delayed
+S10,Edge – KPT is 0 (order already ready),0,2,5,Will,2,0.0,Immediate
+S11,Only one rider available,15,17,1,Zack,16,1.0,Delayed
+S12,Large fleet – 10 riders,20,22,10,G,22,0.0,Immediate
+S13,Rider at exact late-tolerance boundary,15,17,5,Beta,20,0.0,Immediate
+S14,"Random stress – 5 riders, random TTRs",12,14,5,Rider_1,12.8,1.2,Delayed
+S15,High KPT – all riders delayed,30,32,5,P5,32,0.0,Immediate

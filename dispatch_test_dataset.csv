@@ -1,0 +1,77 @@
+scenario_id,label,kpt,buffer,ert,rider_id,rider_name,ttr,arrival_delta,notify_delay,is_valid,selected
+S01,Baseline – Perfect match exists,15,2,17,R001,Alice,5,12,12,Yes,
+S01,Baseline – Perfect match exists,15,2,17,R002,Bob,10,7,7,Yes,
+S01,Baseline – Perfect match exists,15,2,17,R003,Charlie,15,2,2,Yes,
+S01,Baseline – Perfect match exists,15,2,17,R004,Diana,17,0,0.0,Yes,✓ SELECTED
+S01,Baseline – Perfect match exists,15,2,17,R005,Eve,22,-5,0.0,No,
+S02,All riders much faster than KPT,20,2,22,R001,Frank,1,21,21,Yes,
+S02,All riders much faster than KPT,20,2,22,R002,Grace,2,20,20,Yes,
+S02,All riders much faster than KPT,20,2,22,R003,Henry,3,19,19,Yes,
+S02,All riders much faster than KPT,20,2,22,R004,Isla,4,18,18,Yes,
+S02,All riders much faster than KPT,20,2,22,R005,Jack,5,17,17,Yes,✓ SELECTED
+S03,All riders too slow – no valid pick,10,2,12,R001,Karen,20,-8,0.0,No,
+S03,All riders too slow – no valid pick,10,2,12,R002,Leo,25,-13,0.0,No,
+S03,All riders too slow – no valid pick,10,2,12,R003,Mia,30,-18,0.0,No,
+S03,All riders too slow – no valid pick,10,2,12,R004,Noah,35,-23,0.0,No,
+S03,All riders too slow – no valid pick,10,2,12,R005,Olivia,40,-28,0.0,No,
+S04,Very short KPT (5 min),5,2,7,R001,Paul,2,5,5,Yes,
+S04,Very short KPT (5 min),5,2,7,R002,Quinn,5,2,2,Yes,
+S04,Very short KPT (5 min),5,2,7,R003,Rita,7,0,0.0,Yes,✓ SELECTED
+S04,Very short KPT (5 min),5,2,7,R004,Sam,9,-2,0.0,Yes,
+S04,Very short KPT (5 min),5,2,7,R005,Tina,15,-8,0.0,No,
+S05,Very long KPT (45 min),45,2,47,R001,Uma,10,37,37,Yes,
+S05,Very long KPT (45 min),45,2,47,R002,Victor,25,22,22,Yes,
+S05,Very long KPT (45 min),45,2,47,R003,Wendy,40,7,7,Yes,
+S05,Very long KPT (45 min),45,2,47,R004,Xander,47,0,0.0,Yes,✓ SELECTED
+S05,Very long KPT (45 min),45,2,47,R005,Yara,55,-8,0.0,No,
+S06,Tie – two riders equidistant from ERT,15,2,17,R001,Zoe,15,2,2,Yes,✓ SELECTED
+S06,Tie – two riders equidistant from ERT,15,2,17,R002,Aaron,19,-2,0.0,Yes,
+S06,Tie – two riders equidistant from ERT,15,2,17,R003,Beth,10,7,7,Yes,
+S06,Tie – two riders equidistant from ERT,15,2,17,R004,Carl,22,-5,0.0,No,
+S06,Tie – two riders equidistant from ERT,15,2,17,R005,Dee,8,9,9,Yes,
+S07,Only one valid rider,12,2,14,R001,Eli,1,13,13,Yes,
+S07,Only one valid rider,12,2,14,R002,Fay,2,12,12,Yes,
+S07,Only one valid rider,12,2,14,R003,Gil,3,11,11,Yes,
+S07,Only one valid rider,12,2,14,R004,Hana,14,0,0.0,Yes,✓ SELECTED
+S07,Only one valid rider,12,2,14,R005,Ivan,25,-11,0.0,No,
+S08,All riders at exactly ERT,10,2,12,R001,Jade,12,0,0.0,Yes,✓ SELECTED
+S08,All riders at exactly ERT,10,2,12,R002,Kyle,12,0,0.0,Yes,
+S08,All riders at exactly ERT,10,2,12,R003,Luna,12,0,0.0,Yes,
+S08,All riders at exactly ERT,10,2,12,R004,Max,12,0,0.0,Yes,
+S08,All riders at exactly ERT,10,2,12,R005,Nora,12,0,0.0,Yes,
+S09,Fractional TTRs – GPS precision,18,2,20,R001,Omar,4.3,15.7,15.7,Yes,
+S09,Fractional TTRs – GPS precision,18,2,20,R002,Pia,9.7,10.3,10.3,Yes,
+S09,Fractional TTRs – GPS precision,18,2,20,R003,Raj,14.2,5.8,5.8,Yes,
+S09,Fractional TTRs – GPS precision,18,2,20,R004,Sue,19.5,0.5,0.5,Yes,✓ SELECTED
+S09,Fractional TTRs – GPS precision,18,2,20,R005,Tom,22.1,-2.1,0.0,Yes,
+S10,Edge – KPT is 0 (order already ready),0,2,2,R001,Uma,0,2,2,Yes,
+S10,Edge – KPT is 0 (order already ready),0,2,2,R002,Val,1,1,1,Yes,
+S10,Edge – KPT is 0 (order already ready),0,2,2,R003,Will,2,0,0.0,Yes,✓ SELECTED
+S10,Edge – KPT is 0 (order already ready),0,2,2,R004,Xia,3,-1,0.0,Yes,
+S10,Edge – KPT is 0 (order already ready),0,2,2,R005,Yuki,5,-3,0.0,Yes,
+S11,Only one rider available,15,2,17,R001,Zack,16,1,1,Yes,✓ SELECTED
+S12,Large fleet – 10 riders,20,2,22,R001,A,2,20,20,Yes,
+S12,Large fleet – 10 riders,20,2,22,R002,B,6,16,16,Yes,
+S12,Large fleet – 10 riders,20,2,22,R003,C,10,12,12,Yes,
+S12,Large fleet – 10 riders,20,2,22,R004,D,14,8,8,Yes,
+S12,Large fleet – 10 riders,20,2,22,R005,E,18,4,4,Yes,
+S12,Large fleet – 10 riders,20,2,22,R006,F,20,2,2,Yes,
+S12,Large fleet – 10 riders,20,2,22,R007,G,22,0,0.0,Yes,✓ SELECTED
+S12,Large fleet – 10 riders,20,2,22,R008,H,24,-2,0.0,Yes,
+S12,Large fleet – 10 riders,20,2,22,R009,I,26,-4,0.0,No,
+S12,Large fleet – 10 riders,20,2,22,R010,J,30,-8,0.0,No,
+S13,Rider at exact late-tolerance boundary,15,2,17,R001,Alpha,10,7,7,Yes,
+S13,Rider at exact late-tolerance boundary,15,2,17,R002,Beta,20,-3,0.0,Yes,✓ SELECTED
+S13,Rider at exact late-tolerance boundary,15,2,17,R003,Gamma,21,-4,0.0,No,
+S13,Rider at exact late-tolerance boundary,15,2,17,R004,Delta,25,-8,0.0,No,
+S13,Rider at exact late-tolerance boundary,15,2,17,R005,Epsilon,30,-13,0.0,No,
+S14,"Random stress – 5 riders, random TTRs",12,2,14,R001,Rider_1,12.8,1.2,1.2,Yes,✓ SELECTED
+S14,"Random stress – 5 riders, random TTRs",12,2,14,R002,Rider_2,34.2,-20.2,0.0,No,
+S14,"Random stress – 5 riders, random TTRs",12,2,14,R003,Rider_3,4.1,9.9,9.9,Yes,
+S14,"Random stress – 5 riders, random TTRs",12,2,14,R004,Rider_4,3.8,10.2,10.2,Yes,
+S14,"Random stress – 5 riders, random TTRs",12,2,14,R005,Rider_5,6.3,7.7,7.7,Yes,
+S15,High KPT – all riders delayed,30,2,32,R001,P1,5,27,27,Yes,
+S15,High KPT – all riders delayed,30,2,32,R002,P2,10,22,22,Yes,
+S15,High KPT – all riders delayed,30,2,32,R003,P3,20,12,12,Yes,
+S15,High KPT – all riders delayed,30,2,32,R004,P4,30,2,2,Yes,
+S15,High KPT – all riders delayed,30,2,32,R005,P5,32,0,0.0,Yes,✓ SELECTED

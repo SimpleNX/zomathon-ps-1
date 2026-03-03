@@ -1,0 +1,17 @@
+{
+  "name": "kitchen-rush-service",
+  "version": "1.0.0",
+  "description": "Detects kitchen rush conditions via Redis-backed dwell-time analysis",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --testEnvironment=node"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "redis": "^4.6.13"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
